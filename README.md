@@ -19,8 +19,7 @@ A MySQL project exploring how to use subqueries to retrieve data from multiple l
 - MySQL Workbench
 
 ## 🗄 Query
-<img width="1251" height="760" alt="Screenshot 2026-12-25 at 9 35 08 PM" src="https://github.com/user-attachments/assets/cde0d7de-a0f3-4dc3-ae00-b0007b10b098" />
-<img width="1293" height="800" alt="Screenshot 2026-12-25 at 9 34 31 PM" src="https://github.com/user-attachments/assets/219d5357-e75c-41be-96b8-f6acfe201039" />
+<img width="1293" height="800" alt="Screenshot 2026-12-25 at 9 34 31 PM" src="https://github.com/user-attachments/assets/219d5357-e75c-41be-96b8-f6acfe201039" /><img width="1251" height="760" alt="Screenshot 2026-12-25 at 9 35 08 PM" src="https://github.com/user-attachments/assets/5e2d3d8d-a460-4193-bfea-f2f6c08eba63" />
 
 ## 🎯 Project Goal
 
